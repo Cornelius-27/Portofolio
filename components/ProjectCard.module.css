@@ -1,0 +1,32 @@
+/* src/components/ProjectCard.module.css */
+.fallbackCard {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+/* Legacy selectors kept for compatibility but not used by the current Tailwind-based component */
+.card {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+  transform: translateY(-8px);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #0369a1;
+}
+
+.description {
+  color: #475569;
+}
